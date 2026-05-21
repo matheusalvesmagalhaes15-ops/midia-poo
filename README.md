@@ -1,6 +1,6 @@
 # Sistema de Midias em PHP
 
-Projeto simples em PHP para demonstrar os principais conceitos de programacao orientada a objetos:
+Projeto simples em PHP para demonstrar os principais conceitos de programacao orientada a objetos feito por Harrison, Matheus Alves, Gabriel Roque, Felipe, Luís:
 
 ![PHP](https://img.shields.io/badge/PHP-8%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![POO](https://img.shields.io/badge/POO-Heranca%20%7C%20Polimorfismo-blue?style=for-the-badge)
